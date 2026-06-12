@@ -1,0 +1,39 @@
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1677909820'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1273703288'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1273703288'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1273703288'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1677909820'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1677909820'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '686850224'
+}
+ ⨯ Error: Could not find the module "C:\Users\kwonu\Desktop\workspace\nerdmath\ND-Product-Web\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1677909820'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/'
+}

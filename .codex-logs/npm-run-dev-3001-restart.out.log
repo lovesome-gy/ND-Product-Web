@@ -1,0 +1,15 @@
+
+> nd-product-web@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.44.1:3001
+
+ ✓ Starting...
+ ✓ Ready in 3.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 7s (557 modules)
+ GET / 200 in 7743ms
+ GET / 200 in 203ms
+ GET / 200 in 216ms

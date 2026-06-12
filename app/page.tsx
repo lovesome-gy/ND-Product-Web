@@ -10,55 +10,55 @@ import styles from "./page.module.css";
 
 const focusAreas = [
   {
-    title: "Today",
-    label: "Daily recovery",
-    copy: "Resume the next math task, review a missed idea, or start a short fluency set.",
+    title: "오늘 할 일",
+    label: "오늘의 복습",
+    copy: "다음 수학 과제를 이어서 풀고, 놓친 개념을 다시 보거나, 짧은 연산 연습을 시작하세요.",
   },
   {
-    title: "Course Path",
-    label: "5.NF Fractions",
-    copy: "Use level nodes and current lesson state instead of broad SAT-style module branches.",
+    title: "학습 경로",
+    label: "5.NF 분수",
+    copy: "SAT형 큰 단원 분기 대신 레벨 노드와 현재 수업 상태를 기준으로 학습 흐름을 보여줍니다.",
   },
   {
-    title: "Lesson Workspace",
-    label: "Interactive fixed canvas",
-    copy: "Keep the learner focused on one visual model with check, reset, and helper prompts.",
+    title: "수업 작업 공간",
+    label: "고정형 인터랙티브 캔버스",
+    copy: "확인, 초기화, 도움말 프롬프트와 함께 하나의 시각 모델에 집중하게 합니다.",
   },
 ];
 
 const pathNodes = [
-  { title: "Visualize Fractions", status: "done" },
-  { title: "Combining Parts", status: "current" },
-  { title: "Equivalent Fractions", status: "locked" },
-  { title: "Fraction Products", status: "locked" },
+  { title: "분수 시각화", status: "done" },
+  { title: "부분 합치기", status: "current" },
+  { title: "동치분수", status: "locked" },
+  { title: "분수 곱셈", status: "locked" },
 ];
 
 export default function Home() {
   return (
     <main className={styles.productShell}>
-      <aside className={styles.rail} aria-label="NerdMath navigation">
+      <aside className={styles.rail} aria-label="NerdMath 내비게이션">
         <strong className={styles.logo}>NerdMath</strong>
         <nav>
-          <button className={styles.active} type="button">Home</button>
-          <button type="button">Courses</button>
-          <button type="button">Lessons</button>
-          <button type="button">Progress</button>
+          <button className={styles.active} type="button">홈</button>
+          <button type="button">코스</button>
+          <button type="button">수업</button>
+          <button type="button">진도</button>
         </nav>
       </aside>
 
       <section className={styles.workspace}>
         <header className={styles.topbar}>
           <div>
-            <p>Product Web</p>
-            <h1>NerdMath learner flow foundation</h1>
+            <p>제품 웹</p>
+            <h1>NerdMath 학습자 흐름 기반</h1>
           </div>
           <button type="button">
-            Start Learning
+            학습 시작
             <FaChevronRight />
           </button>
         </header>
 
-        <section className={styles.focusGrid} aria-label="Selected reference parts">
+        <section className={styles.focusGrid} aria-label="선택된 참고 영역">
           {focusAreas.map((area) => (
             <article key={area.title}>
               <span>{area.label}</span>
@@ -73,8 +73,8 @@ export default function Home() {
             <header>
               <FaRoute />
               <div>
-                <p>Course Path</p>
-                <h2>Fractions Level 1</h2>
+                <p>학습 경로</p>
+                <h2>분수 레벨 1</h2>
               </div>
             </header>
             <div className={styles.nodeList}>
@@ -90,12 +90,12 @@ export default function Home() {
           <article className={styles.lessonPanel}>
             <header>
               <div>
-                <p>Lesson Workspace</p>
-                <h2>Combining Parts</h2>
+                <p>수업 작업 공간</p>
+                <h2>부분 합치기</h2>
               </div>
-              <button type="button"><FaRegLightbulb /> Hint</button>
+              <button type="button"><FaRegLightbulb /> 힌트</button>
             </header>
-            <div className={styles.fractionModel} aria-label="Fraction model preview">
+            <div className={styles.fractionModel} aria-label="분수 모델 미리보기">
               <span className={styles.shaded} />
               <span />
               <span />
@@ -103,8 +103,8 @@ export default function Home() {
               <span />
             </div>
             <footer>
-              <button type="button">Start over</button>
-              <button type="button">Check</button>
+              <button type="button">처음부터</button>
+              <button type="button">확인</button>
             </footer>
           </article>
         </section>
