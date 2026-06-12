@@ -1,0 +1,214 @@
+.lessonSurface {
+  display: grid;
+  gap: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  min-height: 680px;
+  padding: clamp(22px, 4vw, 48px);
+}
+
+.lessonHeader {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.lessonHeader p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lessonHeader h2 {
+  margin: 4px 0 0;
+  color: var(--text);
+  font-size: 34px;
+  letter-spacing: 0;
+}
+
+.phaseBadge {
+  border-radius: 999px;
+  background: var(--surface-muted);
+  color: var(--blue-strong);
+  font-size: 13px;
+  font-weight: 800;
+  padding: 9px 12px;
+}
+
+.renderer {
+  display: grid;
+  justify-items: center;
+  gap: 26px;
+  padding-block: 10px;
+}
+
+.renderer > p {
+  justify-self: start;
+  margin: 0;
+  color: var(--text);
+  font-size: 18px;
+}
+
+.fractionFrame {
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  padding: clamp(8px, 2vw, 16px);
+}
+
+.correctFrame {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--green) 85%, transparent),
+    0 16px 42px color-mix(in srgb, var(--green) 18%, transparent);
+}
+
+.fractionSvg {
+  aspect-ratio: 1 / 1;
+  display: block;
+  height: min(48vw, 340px);
+  max-height: 340px;
+  min-height: 240px;
+  overflow: visible;
+  width: min(70vw, 340px);
+}
+
+.region,
+.selectedRegion {
+  cursor: pointer;
+  outline: none;
+  pointer-events: visiblePainted;
+  stroke: transparent;
+  stroke-width: 0;
+  transition: fill 140ms ease, filter 140ms ease;
+}
+
+.region {
+  fill: var(--surface);
+}
+
+.selectedRegion {
+  fill: color-mix(in srgb, var(--amber) 72%, var(--surface));
+}
+
+.fractionSvg [role="button"]:focus .region,
+.fractionSvg [role="button"]:focus .selectedRegion {
+  filter: drop-shadow(0 0 5px var(--green));
+}
+
+.fractionSvg [role="button"]:hover .region {
+  fill: color-mix(in srgb, var(--amber) 18%, var(--surface));
+}
+
+.partitionLine {
+  fill: none;
+  pointer-events: none;
+  stroke: var(--text);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.feedbackPanel {
+  display: grid;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface-muted) 28%, var(--surface));
+  padding: 18px;
+}
+
+.feedbackPanel p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.lessonActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primaryButton,
+.secondaryButton,
+.ghostButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 800;
+  min-height: 44px;
+  padding: 11px 16px;
+}
+
+.primaryButton {
+  border: 0;
+  background: var(--blue);
+  box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--text) 18%, transparent);
+  color: var(--surface);
+}
+
+.primaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.secondaryButton,
+.ghostButton {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.unsupportedWidget {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+@media (max-width: 640px) {
+  .lessonSurface {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .lessonHeader {
+    grid-template-columns: 1fr;
+  }
+
+  .lessonHeader h2 {
+    font-size: 28px;
+  }
+
+  .phaseBadge {
+    justify-self: start;
+  }
+
+  .renderer > p {
+    font-size: 16px;
+  }
+
+  .fractionSvg {
+    height: min(82vw, 300px);
+    min-height: 220px;
+    width: min(82vw, 300px);
+  }
+
+  .lessonActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton,
+  .ghostButton {
+    width: 100%;
+  }
+}
