@@ -1,7 +1,7 @@
 "use client";
 
 import type { LearningItem, LearningWidgetId, UserInput } from "../contracts";
-import { FractionAreaSelectWidget } from "./FractionAreaSelectWidget";
+import { getWidget } from "./widgetRegistry";
 import styles from "./LessonExperience.module.css";
 
 type LearningRendererProps = {
@@ -25,8 +25,9 @@ export function LearningRenderer({
             return <p key={block.id}>{block.text}</p>;
           case "widget": {
             const widget = lesson.widgets[block.widgetId];
+            const WidgetComponent = getWidget(widget.type);
 
-            if (widget.type !== "fraction-area-select") {
+            if (WidgetComponent === undefined) {
               return (
                 <p className={styles.unsupportedWidget} key={block.id}>
                   지원하지 않는 위젯입니다.
@@ -35,12 +36,12 @@ export function LearningRenderer({
             }
 
             return (
-              <FractionAreaSelectWidget
+              <WidgetComponent
                 isSubmittedCorrect={isSubmittedCorrect}
                 key={block.id}
                 onChange={(input) => onUserInput(block.widgetId, input)}
-                options={widget.options}
                 value={userInput[block.widgetId]}
+                widget={widget}
               />
             );
           }
