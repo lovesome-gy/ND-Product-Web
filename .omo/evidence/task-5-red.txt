@@ -1,0 +1,10 @@
+
+> nd-product-web@0.1.0 test:learning
+> rm -rf .tmp-learning-tests && tsc -p tsconfig.learning-tests.json && node .tmp-learning-tests/tests/learning/learning.test.js
+
+tests/learning/learning.test.ts(3,38): error TS2307: Cannot find module '../../app/learning/lessons/combiningParts' or its corresponding type declarations.
+tests/learning/learning.test.ts(8,8): error TS2307: Cannot find module '../../app/learning/runtime/reducer' or its corresponding type declarations.
+tests/learning/learning.test.ts(9,41): error TS2307: Cannot find module '../../app/learning/scoring/fractionAreaSelect' or its corresponding type declarations.
+tests/learning/learning.test.ts(10,46): error TS2307: Cannot find module '../../app/learning/contracts' or its corresponding type declarations.
+tests/learning/learning.test.ts(69,25): error TS7006: Parameter 'event' implicitly has an 'any' type.
+tests/learning/learning.test.ts(99,32): error TS7006: Parameter 'event' implicitly has an 'any' type.

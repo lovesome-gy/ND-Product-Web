@@ -1,0 +1,10 @@
+Cleanup receipt
+bash pid 151 already stopped or unavailable
+stopped listener pid 28708
+removed .codex-logs/npm-run-dev-3002.pid
+removed .codex-logs/npm-run-dev-3002.out.log
+removed .codex-logs/npm-run-dev-3002.err.log
+Remaining LISTENING ports 3000/3001/3002:
+none
+Remaining temp dirs:
+none

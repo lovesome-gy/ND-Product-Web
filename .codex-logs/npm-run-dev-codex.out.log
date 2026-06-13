@@ -1,0 +1,20 @@
+
+> nd-product-web@0.1.0 dev
+> next dev --port 3000
+
+   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.44.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 4.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 1562ms (573 modules)
+ HEAD / 200 in 2369ms
+ GET / 200 in 194ms
+ GET / 200 in 96ms
+ GET / 200 in 237ms
+ GET / 200 in 129ms
+ HEAD / 200 in 81ms
+ GET / 200 in 150ms
+ GET / 200 in 154ms

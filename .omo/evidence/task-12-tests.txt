@@ -1,0 +1,44 @@
+
+> nd-product-web@0.1.0 test:learning
+> node -e "require('fs').rmSync('.tmp-learning-tests',{recursive:true,force:true})" && tsc -p tsconfig.learning-tests.json && node .tmp-learning-tests/tests/learning/learning.test.js
+
+TAP version 13
+# Subtest: combiningPartsLesson stores all one-third correct selections as data
+ok 1 - combiningPartsLesson stores all one-third correct selections as data
+  ---
+  duration_ms: 1.7932
+  ...
+# Subtest: scoreFractionAreaSelect accepts each equal vertical third
+ok 2 - scoreFractionAreaSelect accepts each equal vertical third
+  ---
+  duration_ms: 0.4057
+  ...
+# Subtest: scoreFractionAreaSelect rejects empty, unknown, partial, and mixed selections
+ok 3 - scoreFractionAreaSelect rejects empty, unknown, partial, and mixed selections
+  ---
+  duration_ms: 0.2096
+  ...
+# Subtest: learningReducer records input and correct/incorrect attempt events
+ok 4 - learningReducer records input and correct/incorrect attempt events
+  ---
+  duration_ms: 1.411
+  ...
+# Subtest: learningReducer supports hint, retry, skip, explanation, concept confirmation, and reset
+ok 5 - learningReducer supports hint, retry, skip, explanation, concept confirmation, and reset
+  ---
+  duration_ms: 0.3717
+  ...
+# Subtest: restoreLearningState resets invalid persisted data and restores valid state
+ok 6 - restoreLearningState resets invalid persisted data and restores valid state
+  ---
+  duration_ms: 0.5567
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17.0745

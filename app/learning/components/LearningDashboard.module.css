@@ -1,0 +1,323 @@
+.dashboard {
+  display: grid;
+  gap: 20px;
+}
+
+.onboardingCard,
+.loopCard,
+.reconnectCard,
+.courseCard,
+.modelCard,
+.masteryCard {
+  display: grid;
+  gap: 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+
+.onboardingCard {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.onboardingCard p,
+.loopCard p,
+.modelCard > p,
+.masteryList p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.onboardingCard p {
+  color: var(--green);
+  font-weight: 900;
+}
+
+.onboardingCard h2,
+.loopCard h2,
+.reconnectCard h2,
+.courseCard h2,
+.modelCard h2,
+.masteryCard h2 {
+  margin: 6px 0 0;
+  color: var(--text);
+  letter-spacing: 0;
+}
+
+.onboardingCard span {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.onboardingActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.onboardingActions button,
+.loopCard button,
+.modelCard header button {
+  cursor: pointer;
+  font-weight: 900;
+  min-height: 44px;
+  border-radius: 8px;
+  padding: 0 14px;
+}
+
+.onboardingActions button:first-child {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.onboardingActions button:last-child,
+.loopCard button,
+.modelCard header button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  background: var(--blue);
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18);
+  color: #fff;
+}
+
+.todayGrid,
+.detailGrid {
+  display: grid;
+  gap: 20px;
+}
+
+.todayGrid {
+  grid-template-columns: minmax(340px, 0.95fr) minmax(360px, 1.05fr);
+}
+
+.detailGrid {
+  grid-template-columns: minmax(340px, 1.05fr) minmax(320px, 0.9fr);
+}
+
+.cardKicker,
+.courseCard header,
+.modelCard header,
+.masteryCard header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.cardKicker,
+.courseCard header > svg,
+.masteryCard header > svg {
+  color: var(--blue-strong);
+  font-size: 14px;
+  font-weight: 850;
+}
+
+.loopCard h2,
+.reconnectCard h2 {
+  font-size: 28px;
+  line-height: 1.22;
+}
+
+.weekRow {
+  display: grid;
+  grid-template-columns: repeat(5, 54px);
+  gap: 10px;
+}
+
+.weekRow span {
+  display: grid;
+  place-items: center;
+  gap: 5px;
+  height: 54px;
+  border: 2px solid #e4eafe;
+  border-radius: 50%;
+  color: #aeb9d2;
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.weekRow .completeDay {
+  border-color: #cdeedb;
+  background: #edf9f2;
+  color: var(--green);
+}
+
+.retryList,
+.courseList,
+.masteryList {
+  display: grid;
+  gap: 10px;
+}
+
+.retryList button,
+.courseNode {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 850;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.retryList button span {
+  border-radius: 999px;
+  background: #fff7db;
+  color: #9b6b00;
+  font-size: 12px;
+  padding: 5px 8px;
+}
+
+.courseNode {
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+}
+
+.courseNode span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #edf1f7;
+  color: #8791a6;
+}
+
+.courseNode strong,
+.masteryList strong {
+  color: var(--text);
+}
+
+.courseNode small {
+  color: var(--muted);
+  font-weight: 750;
+}
+
+.courseNode.done span,
+.masteryList .earned svg {
+  background: #e8f8ef;
+  color: var(--green);
+}
+
+.courseNode.current {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(79, 115, 246, 0.12);
+}
+
+.courseNode.current span {
+  background: var(--blue);
+  color: #fff;
+}
+
+.courseNode.retry span {
+  background: #fff4da;
+  color: #b77700;
+}
+
+.courseNode.locked {
+  cursor: not-allowed;
+  opacity: 0.68;
+}
+
+.modelCard {
+  align-content: start;
+}
+
+.modelCard header {
+  justify-content: space-between;
+}
+
+.fractionPreview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  justify-self: center;
+  width: min(100%, 330px);
+  aspect-ratio: 1.3 / 1;
+  border: 3px solid var(--text);
+}
+
+.fractionPreview span {
+  border-right: 2px solid var(--text);
+  border-bottom: 2px solid var(--text);
+  background: #fff;
+}
+
+.fractionPreview span:nth-child(3),
+.fractionPreview span:nth-child(5) {
+  border-right: 0;
+}
+
+.fractionPreview span:nth-child(4),
+.fractionPreview span:nth-child(5) {
+  border-bottom: 0;
+}
+
+.fractionPreview .shaded {
+  grid-row: 1 / 3;
+  background: #ffefad;
+}
+
+.masteryCard {
+  grid-column: 2;
+}
+
+.masteryList div {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 4px 10px;
+  align-items: center;
+}
+
+.masteryList svg {
+  grid-row: span 2;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #eef2f8;
+  color: #8995aa;
+  padding: 7px;
+}
+
+.masteryList p {
+  grid-column: 2;
+}
+
+@media (max-width: 980px) {
+  .onboardingCard,
+  .todayGrid,
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .masteryCard {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .weekRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .weekRow span {
+    width: 54px;
+  }
+
+  .onboardingActions,
+  .loopCard button {
+    width: 100%;
+  }
+}

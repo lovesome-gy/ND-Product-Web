@@ -1,0 +1,9 @@
+app/learning/lessons/combiningParts.ts 77
+app/learning/runtime/reducer.ts 196
+app/learning/scoring/fractionAreaSelect.ts 58
+app/learning/components/FractionAreaSelectWidget.tsx 101
+app/learning/components/LearningHome.tsx 141
+app/learning/components/LearningRenderer.tsx 50
+app/learning/components/LessonRuntime.tsx 153
+tests/learning/learning.test.ts 102
+app/page.tsx 4

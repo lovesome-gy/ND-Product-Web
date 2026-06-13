@@ -1,0 +1,13 @@
+Forbidden implementation pattern audit
+LOC audit
+   78 app/learning/lessons/combiningParts.ts
+  219 app/learning/runtime/reducer.ts
+   69 app/learning/scoring/fractionAreaSelect.ts
+  110 app/learning/components/FractionAreaSelectWidget.tsx
+  152 app/learning/components/LearningHome.tsx
+   55 app/learning/components/LearningRenderer.tsx
+  174 app/learning/components/LessonRuntime.tsx
+  115 tests/learning/learning.test.ts
+  181 .omo/qa/browser-flow.cjs
+   74 .omo/qa/keyboard-a11y.cjs
+ 1227 total

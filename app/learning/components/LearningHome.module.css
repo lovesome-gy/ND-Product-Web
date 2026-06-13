@@ -1,0 +1,178 @@
+.productShell {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.rail {
+  position: sticky;
+  top: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 28px;
+  height: 100vh;
+  border-right: 1px solid var(--line);
+  background: #fbfcff;
+  padding: 24px 18px;
+}
+
+.logo,
+.rail button,
+.topbar button {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo {
+  gap: 10px;
+  color: #142033;
+  font-size: 25px;
+  font-weight: 950;
+  letter-spacing: 0;
+}
+
+.logo span {
+  width: 32px;
+  height: 32px;
+  border: 7px solid #142033;
+  border-right-color: var(--blue);
+  border-radius: 50%;
+}
+
+.rail nav {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.rail button {
+  gap: 12px;
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-weight: 800;
+  padding: 0 12px;
+  text-align: left;
+}
+
+.rail button.active,
+.rail button:hover {
+  background: var(--surface-muted);
+  color: var(--blue-strong);
+}
+
+.accountCard {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 12px;
+}
+
+.accountCard > span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e8f4ff;
+  color: var(--blue-strong);
+  font-weight: 900;
+}
+
+.accountCard strong {
+  color: var(--text);
+}
+
+.accountCard p,
+.topbar p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.workspace {
+  display: grid;
+  gap: 22px;
+  padding: 28px;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.topbar p {
+  font-size: 14px;
+  font-weight: 850;
+}
+
+.topbar h1 {
+  margin: 6px 0 0;
+  color: var(--text);
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+
+.topbar button {
+  gap: 9px;
+  justify-content: center;
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--blue);
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  padding: 0 18px;
+}
+
+@media (max-width: 980px) {
+  .productShell,
+  .topbar {
+    grid-template-columns: 1fr;
+  }
+
+  .rail {
+    position: static;
+    height: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .rail nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .rail button {
+    justify-content: center;
+  }
+
+  .workspace {
+    padding: 20px;
+  }
+
+  .topbar button {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 620px) {
+  .rail nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .topbar button {
+    width: 100%;
+  }
+}

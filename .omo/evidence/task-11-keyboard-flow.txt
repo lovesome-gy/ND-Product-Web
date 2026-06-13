@@ -1,0 +1,40 @@
+[
+  {
+    "id": "left-column",
+    "role": "button",
+    "label": "left third",
+    "pressed": "false",
+    "tabIndex": "0"
+  },
+  {
+    "id": "middle-top",
+    "role": "button",
+    "label": "top half of the middle third",
+    "pressed": "false",
+    "tabIndex": "0"
+  },
+  {
+    "id": "middle-bottom",
+    "role": "button",
+    "label": "bottom half of the middle third",
+    "pressed": "false",
+    "tabIndex": "0"
+  },
+  {
+    "id": "right-top",
+    "role": "button",
+    "label": "top triangle of the right third",
+    "pressed": "false",
+    "tabIndex": "0"
+  },
+  {
+    "id": "right-bottom",
+    "role": "button",
+    "label": "bottom triangle of the right third",
+    "pressed": "false",
+    "tabIndex": "0"
+  }
+]
+tab 1: non-region
+tab 2: left-column
+PASS: keyboard selected left-column and check button confirmed answer

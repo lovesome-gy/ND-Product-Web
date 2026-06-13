@@ -1,0 +1,3 @@
+.codex-logs/npm-run-dev-3001-restart.out.log
+app/page.tsx
+package.json
